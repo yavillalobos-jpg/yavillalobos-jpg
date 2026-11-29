@@ -6,12 +6,18 @@
 <!-- Texto que se escribe solo -->
 <p align="center">
   <a href="https://github.com/yavillalobos-jpg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=FFD200&center=true&vCenter=true&width=650&lines=Hello%2C+Goodbye...+%C2%A1y+bienvenid%40!+%F0%9F%91%8B;Here+Comes+the+Sun+%E2%98%80%EF%B8%8F;All+You+Need+Is+Python+%F0%9F%90%8D;Come+Together+%F0%9F%8E%B8;Let+It+Be+%E2%9C%8C%EF%B8%8F" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=FFD200&center=true&vCenter=true&width=650&lines=%C2%A1Hola!+%F0%9F%91%8B;Este+es+mi+perfil" alt="Typing SVG" />
   </a>
 </p>
 
+<!-- 🎞️ Si quieres un GIF de The Beatles, arrástralo justo debajo de esta línea -->
+
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=yavillalobos-jpg&label=Visitas&color=FF6F3C&style=for-the-badge" alt="visitas" />
+  <a href="https://open.spotify.com/search/The%20Beatles">
+    <img src="https://img.shields.io/badge/Escuchando-The%20Beatles-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Escuchando The Beatles" />
+  </a>
 </p>
 
 <p align="center">🚶 🚶 🚶 🚶</p>
@@ -46,7 +52,7 @@
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/FFD200/yavillalobos-jpg" alt="gráfico de contribuciones" width="90%" />
+  <img src="https://raw.githubusercontent.com/yavillalobos-jpg/yavillalobos-jpg/output/serpiente.svg" alt="serpiente" width="90%" />
 </p>
 
 <h3 align="center">☮️ Peace &amp; Love ☮️</h3>
