@@ -1,61 +1,55 @@
-<!-- Banner animado -->
+<!-- Banner psicodélico -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=¡Hola!%20Soy%20Alessandro&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=C%23%20%E2%80%A2%20.NET%20%E2%80%A2%20Python&descAlignY=58&descSize=18" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD200,35:FF6F3C,70:E63946,100:2E86DE&height=210&section=header&text=¡Hola!%20Soy%20Alessandro&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=%F0%9F%8E%B8%20Fan%20de%20The%20Beatles%20%E2%80%A2%20Aprendiendo%20Python%20%F0%9F%90%8D&descAlignY=56&descSize=18" alt="banner" />
 </p>
 
 <!-- Texto que se escribe solo -->
 <p align="center">
   <a href="https://github.com/yavillalobos-jpg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=Bienvenid%40+a+mi+perfil+%F0%9F%91%8B;Programo+en+C%23+y+.NET+%F0%9F%92%9C;Aprendiendo+Python+%F0%9F%90%8D;Siempre+creando+algo+nuevo+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=FFD200&center=true&vCenter=true&width=650&lines=Hello%2C+Goodbye...+%C2%A1y+bienvenid%40!+%F0%9F%91%8B;Here+Comes+the+Sun+%E2%98%80%EF%B8%8F;All+You+Need+Is+Python+%F0%9F%90%8D;Come+Together+%F0%9F%8E%B8;Let+It+Be+%E2%9C%8C%EF%B8%8F" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yavillalobos-jpg&label=Visitas&color=blueviolet&style=for-the-badge" alt="visitas" />
+  <img src="https://komarev.com/ghpvc/?username=yavillalobos-jpg&label=Visitas&color=FF6F3C&style=for-the-badge" alt="visitas" />
 </p>
 
----
-
-## 💜 Sobre mí
-
-- 🔭 Actualmente trabajo en **Proyecto Bookswap** y **Fritangita Sabrosa**
-- 🌱 Estoy aprendiendo **Python** y mejorando en **.NET**
-- 💬 Pregúntame sobre **C#, aplicaciones de escritorio y web**
+<p align="center">🚶 🚶 🚶 🚶</p>
 
 ---
 
-## 🛠️ Tecnologías y herramientas
+## 🎸 Sobre mí
+
+- 🐍 Estoy aprendiendo **Python**
+
+---
+
+## 🥁 Tecnologías
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,python,html,css,visualstudio,vscode,git,github&perline=9" alt="tecnologías" />
+    <img src="https://skillicons.dev/icons?i=cs,python,github" alt="tecnologías" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" />
 </p>
 
 ---
 
-## 📊 Estadísticas
+## 🌈 Estadísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yavillalobos-jpg&show_icons=true&theme=radical&hide_border=true&count_private=true&locale=es" alt="estadísticas" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yavillalobos-jpg&layout=compact&theme=radical&hide_border=true&locale=es" alt="lenguajes" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yavillalobos-jpg&show_icons=true&hide_border=true&count_private=true&locale=es&bg_color=1A1033&title_color=FFD200&icon_color=FF6F3C&text_color=F5F5F5" alt="estadísticas" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yavillalobos-jpg&layout=compact&hide_border=true&locale=es&bg_color=1A1033&title_color=FFD200&text_color=F5F5F5" alt="lenguajes" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=yavillalobos-jpg&theme=radical&hide_border=true&locale=es" alt="racha" />
+  <img src="https://streak-stats.demolab.com?user=yavillalobos-jpg&hide_border=true&locale=es&background=1A1033&ring=FFD200&fire=FF6F3C&currStreakLabel=FFD200&sideLabels=F5F5F5&currStreakNum=F5F5F5&sideNums=F5F5F5&dates=BBBBBB&stroke=E63946" alt="racha" />
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/C77DFF/yavillalobos-jpg" alt="gráfico de contribuciones" width="90%" />
+  <img src="https://ghchart.rshah.org/FFD200/yavillalobos-jpg" alt="gráfico de contribuciones" width="90%" />
 </p>
 
 <!-- Banner inferior -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E86DE,35:E63946,70:FF6F3C,100:FFD200&height=120&section=footer&text=Peace%20%26%20Love%20%E2%98%AE%EF%B8%8F&fontSize=24&fontColor=ffffff&fontAlignY=70" alt="footer" />
 </p>
