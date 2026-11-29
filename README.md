@@ -49,7 +49,9 @@
   <img src="https://ghchart.rshah.org/FFD200/yavillalobos-jpg" alt="gráfico de contribuciones" width="90%" />
 </p>
 
+<h3 align="center">☮️ Peace &amp; Love ☮️</h3>
+
 <!-- Banner inferior -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E86DE,35:E63946,70:FF6F3C,100:FFD200&height=120&section=footer&text=Peace%20%26%20Love%20%E2%98%AE%EF%B8%8F&fontSize=24&fontColor=ffffff&fontAlignY=70" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E86DE,35:E63946,70:FF6F3C,100:FFD200&height=120&section=footer" alt="footer" />
 </p>
