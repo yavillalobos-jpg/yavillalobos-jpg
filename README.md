@@ -52,7 +52,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yavillalobos-jpg&theme=radical&hide_border=true&area=true" alt="gráfico de actividad" />
+  <img src="https://ghchart.rshah.org/C77DFF/yavillalobos-jpg" alt="gráfico de contribuciones" width="90%" />
 </p>
 
 <!-- Banner inferior -->
