@@ -26,11 +26,11 @@
 
 ## 🎸 Sobre mí
 
-- 🐍 Estoy aprendiendo **Python**
+- Estoy aprendiendo **Python**
 
 ---
 
-## 🥁 Tecnologías
+##  Tecnologías
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -40,7 +40,7 @@
 
 ---
 
-## 🌈 Estadísticas
+##  Estadísticas
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=yavillalobos-jpg&show_icons=true&hide_border=true&count_private=true&locale=es&bg_color=1A1033&title_color=FFD200&icon_color=FF6F3C&text_color=F5F5F5" alt="estadísticas" />
